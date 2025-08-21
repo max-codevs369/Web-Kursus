@@ -9,29 +9,32 @@
 </head>
 <body data-bs-theme="dark">
 
-<nav class="navbar navbar-expand-lg bg-body-tertiary">
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
     <div class="container">
         <a class="navbar-brand" href="#">@include('component.nameapp')</a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" 
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" 
+                aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
+        
         <div class="collapse navbar-collapse" id="navbarSupportedContent">
             <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
                 <li class="nav-item">
-                    <a class="nav-link" href="#">Login</a>
+                    <a class="nav-link text-white" href="{{route('login')}}">Login</a>
                 </li>
                 <li class="nav-item">
-                    <a style="color:#fff;" class="nav-link" href="#">Register</a>
+                    <a class="nav-link text-white" href="#">Register</a>
                 </li>
             </ul>
         </div>
     </div>
 </nav>
 
+
 <main class="py-5">
     <section>
         <div class="container">
-            @include('component.notif')
             <h3 class="mb-3 text-center">Register</h3>
             <div class="row justify-content-center">
                 <div class="col-md-7">
@@ -89,5 +92,6 @@
     </section>
 </main>
 @include('component.notif')
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

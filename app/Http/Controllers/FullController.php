@@ -54,7 +54,7 @@ class FullController extends Controller
       $user->password = bcrypt($request->password);
       $user->save();
 
-      return back()->withSuccess('Registration is successfully');
+      return redirect()->route('login')->withSuccess('Registration is successfully');
 
     }
 
@@ -81,7 +81,7 @@ class FullController extends Controller
       ];
 
       if(Auth::attempt($data)){
-        return redirect()->route('index');
+        return redirect()->route('index')->withSuccess('Login succesfully!');
       }else{
         return back()->withErrors(['password' => 'Password is incorrect']);
       }
@@ -90,7 +90,7 @@ class FullController extends Controller
     function logout(){
       Auth::logout();
 
-      return redirect()->route('login');
+      return redirect()->route('login')->withSuccess('Logout is succesfully!');
     }
 
     

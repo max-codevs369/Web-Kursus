@@ -8,4 +8,9 @@ export default defineConfig({
             refresh: true,
         }),
     ],
+    // server: {
+    //     host: true,
+    //     strictPort: true,
+    //     allowedHosts: ['7937-114-125-57-1.ngrok-free.app'],
+    // }
 });
